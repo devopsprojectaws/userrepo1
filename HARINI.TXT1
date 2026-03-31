@@ -1,3 +1,15 @@
+
+ <build>
+        <plugins>
+            <plugin>
+                <groupId>org.springframework.boot</groupId>
+                <artifactId>spring-boot-maven-plugin</artifactId>
+            </plugin>
+        </plugins>
+    </build>
+
+</project>
+
 Common CI/CD File Names
 The specific name and syntax of the CI/CD file depend on the platform you are using:
 GitLab CI/CD: Uses a file named .gitlab-ci.yml.
